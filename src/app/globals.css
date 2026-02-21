@@ -1,0 +1,72 @@
+@import "tailwindcss";
+
+:root {
+  --background: #ffffff;
+  --foreground: #171717;
+  --wine-red: #8B1A1A;
+  --wine-red-dark: #6B1414;
+  --border-color: #E5E5E5;
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --font-sans: var(--font-geist-sans);
+  --font-mono: var(--font-geist-mono);
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html, body {
+  max-width: 100vw;
+  overflow-x: hidden;
+  font-family: -apple-system, BlinkMacSystemFont, 'Hiragino Sans', 'Yu Gothic', sans-serif;
+  background-color: #f0f0f0;
+  color: #1A1A1A;
+}
+
+.app-container {
+  max-width: 430px;
+  margin: 0 auto;
+  min-height: 100dvh;
+  position: relative;
+  background: white;
+  box-shadow: 0 0 20px rgba(0,0,0,0.1);
+}
+
+.page-content {
+  padding-bottom: 90px;
+  overflow-x: hidden;
+}
+
+.bottom-nav {
+  position: fixed;
+  bottom: 0;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 100%;
+  max-width: 430px;
+  background: white;
+  border-top: 1px solid #E5E5E5;
+  z-index: 100;
+}
+
+.wine-card-red { background: linear-gradient(135deg, #8B1A4A 0%, #C0392B 100%); }
+.wine-card-white { background: linear-gradient(135deg, #C8A96E 0%, #E8CC8A 100%); }
+.wine-card-rose { background: linear-gradient(135deg, #E89AAA 0%, #F4C2C2 100%); }
+.wine-card-sparkling { background: linear-gradient(135deg, #5B8DB8 0%, #85B8E8 100%); }
+.wine-card-orange { background: linear-gradient(135deg, #F4A460 0%, #FDBF6A 100%); }
+.wine-card-sweet { background: linear-gradient(135deg, #C46094 0%, #E890B4 100%); }
+.wine-card-fortified { background: linear-gradient(135deg, #4CAF7A 0%, #76D4A0 100%); }
+.wine-card-other { background: linear-gradient(135deg, #9E9E9E 0%, #BDBDBD 100%); }
+
+.line-clamp-2 {
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
